@@ -1,0 +1,3 @@
+.env
+client_secret*.json
+retorno_api.json
